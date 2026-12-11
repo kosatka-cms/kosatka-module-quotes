@@ -191,6 +191,15 @@ blog and this module (`app install -demo -modules quotes`),
 address) takes them again into `docs/screenshots/` - Python 3 and
 Google Chrome are all it needs.
 
+## Releases
+
+Each `vX.Y.Z` tag on main publishes a
+[GitHub release](../../releases) with notes from the merged pull
+requests (`.github/workflows/release.yml`). A site with the module sees
+a newer release on its status report; a release fixing a security issue
+has a `## Security` section in its notes, and sites mark it as a
+security update.
+
 ## License
 
 MIT

@@ -63,7 +63,7 @@ func (QuoteAuthor) Annotations() []schema.Annotation {
 func (QuoteAuthor) Fields() []ent.Field {
 	return []ent.Field{
 		field.Int("id").SchemaType(schemakit.MySQLType("int")),
-		field.String("name").MaxLen(255).NotEmpty().Unique(),
+		field.String("name").MaxRuneLen(255).NotEmpty().Unique(),
 		field.Int("node_id").SchemaType(schemakit.MySQLType("int unsigned")).Optional().Nillable(),
 	}
 }
